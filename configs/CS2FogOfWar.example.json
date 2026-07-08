@@ -1,0 +1,15 @@
+{
+  "ConfigVersion": 1,
+  "Enabled": true,
+  "Mode": "los",
+  "AlwaysRevealRadius": 300.0,
+  "ViewConeHalfAngle": 110.0,
+  "VisibilityGraceMs": 200,
+  "GunfireRevealMs": 500,
+  "TraceCacheMs": 30,
+  "RevealTeammates": true,
+  "RevealToSpectators": true,
+  "CullWeapons": true,
+  "IgnoreBotReceivers": true,
+  "Debug": false
+}

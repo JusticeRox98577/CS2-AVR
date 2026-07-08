@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>CS2FogOfWar</AssemblyName>
+    <RootNamespace>CS2FogOfWar</RootNamespace>
+    <!-- CounterStrikeSharp loads plugins as class libraries. -->
+    <OutputType>Library</OutputType>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <Version>0.1.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!--
+      The CounterStrikeSharp API is published on NuGet. Pin this to the version
+      that matches the runtime installed on your server. See docs/BUILDING.md.
+    -->
+    <PackageReference Include="CounterStrikeSharp.API" Version="1.0.305">
+      <Private>false</Private>
+      <ExcludeAssets>runtime</ExcludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+</Project>
